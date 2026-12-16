@@ -1,6 +1,6 @@
 {
   "schema": "ucy-v85-urock-direction-1",
-  "forecast_run": "20261215",
+  "forecast_run": "20261216",
   "width": 499,
   "height": 263,
   "bounds": [
@@ -28,149 +28,29 @@
   "direction_reference_speed_m_s": 3.0,
   "hourly": [
     {
-      "time_utc": "2026-12-15T10:00:00Z",
-      "direction_case": "WD_327",
-      "file": "WD_327.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T11:00:00Z",
-      "direction_case": "WD_330",
-      "file": "WD_330.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T12:00:00Z",
-      "direction_case": "WD_336",
-      "file": "WD_336.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T13:00:00Z",
-      "direction_case": "WD_324",
-      "file": "WD_324.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T14:00:00Z",
-      "direction_case": "WD_315",
-      "file": "WD_315.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T15:00:00Z",
-      "direction_case": "WD_309",
-      "file": "WD_309.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T16:00:00Z",
-      "direction_case": "WD_300",
-      "file": "WD_300.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T17:00:00Z",
-      "direction_case": "WD_291",
-      "file": "WD_291.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T18:00:00Z",
-      "direction_case": "WD_285",
-      "file": "WD_285.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T19:00:00Z",
-      "direction_case": "WD_288",
-      "file": "WD_288.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T20:00:00Z",
-      "direction_case": "WD_297",
-      "file": "WD_297.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T21:00:00Z",
-      "direction_case": "WD_306",
-      "file": "WD_306.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T22:00:00Z",
-      "direction_case": "WD_312",
-      "file": "WD_312.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-15T23:00:00Z",
-      "direction_case": "WD_318",
-      "file": "WD_318.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T00:00:00Z",
-      "direction_case": "WD_324",
-      "file": "WD_324.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T01:00:00Z",
-      "direction_case": "WD_315",
-      "file": "WD_315.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T02:00:00Z",
-      "direction_case": "WD_309",
-      "file": "WD_309.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T03:00:00Z",
-      "direction_case": "WD_303",
-      "file": "WD_303.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T04:00:00Z",
-      "direction_case": "WD_303",
-      "file": "WD_303.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T05:00:00Z",
-      "direction_case": "WD_303",
-      "file": "WD_303.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T06:00:00Z",
-      "direction_case": "WD_306",
-      "file": "WD_306.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T07:00:00Z",
-      "direction_case": "WD_342",
-      "file": "WD_342.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T08:00:00Z",
-      "direction_case": "WD_006",
-      "file": "WD_006.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T09:00:00Z",
-      "direction_case": "WD_018",
-      "file": "WD_018.f32.gz"
-    },
-    {
       "time_utc": "2026-12-16T10:00:00Z",
-      "direction_case": "WD_015",
-      "file": "WD_015.f32.gz"
+      "direction_case": "WD_003",
+      "file": "WD_003.f32.gz"
     },
     {
       "time_utc": "2026-12-16T11:00:00Z",
-      "direction_case": "WD_012",
-      "file": "WD_012.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T12:00:00Z",
-      "direction_case": "WD_009",
-      "file": "WD_009.f32.gz"
-    },
-    {
-      "time_utc": "2026-12-16T13:00:00Z",
       "direction_case": "WD_006",
       "file": "WD_006.f32.gz"
     },
     {
+      "time_utc": "2026-12-16T12:00:00Z",
+      "direction_case": "WD_006",
+      "file": "WD_006.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-16T13:00:00Z",
+      "direction_case": "WD_003",
+      "file": "WD_003.f32.gz"
+    },
+    {
       "time_utc": "2026-12-16T14:00:00Z",
-      "direction_case": "WD_000",
-      "file": "WD_000.f32.gz"
+      "direction_case": "WD_357",
+      "file": "WD_357.f32.gz"
     },
     {
       "time_utc": "2026-12-16T15:00:00Z",
@@ -179,18 +59,18 @@
     },
     {
       "time_utc": "2026-12-16T16:00:00Z",
-      "direction_case": "WD_351",
-      "file": "WD_351.f32.gz"
+      "direction_case": "WD_348",
+      "file": "WD_348.f32.gz"
     },
     {
       "time_utc": "2026-12-16T17:00:00Z",
-      "direction_case": "WD_348",
-      "file": "WD_348.f32.gz"
+      "direction_case": "WD_345",
+      "file": "WD_345.f32.gz"
     },
     {
       "time_utc": "2026-12-16T18:00:00Z",
-      "direction_case": "WD_348",
-      "file": "WD_348.f32.gz"
+      "direction_case": "WD_345",
+      "file": "WD_345.f32.gz"
     },
     {
       "time_utc": "2026-12-16T19:00:00Z",
@@ -199,63 +79,63 @@
     },
     {
       "time_utc": "2026-12-16T20:00:00Z",
-      "direction_case": "WD_336",
-      "file": "WD_336.f32.gz"
+      "direction_case": "WD_339",
+      "file": "WD_339.f32.gz"
     },
     {
       "time_utc": "2026-12-16T21:00:00Z",
-      "direction_case": "WD_327",
-      "file": "WD_327.f32.gz"
+      "direction_case": "WD_339",
+      "file": "WD_339.f32.gz"
     },
     {
       "time_utc": "2026-12-16T22:00:00Z",
-      "direction_case": "WD_321",
-      "file": "WD_321.f32.gz"
+      "direction_case": "WD_333",
+      "file": "WD_333.f32.gz"
     },
     {
       "time_utc": "2026-12-16T23:00:00Z",
-      "direction_case": "WD_315",
-      "file": "WD_315.f32.gz"
+      "direction_case": "WD_330",
+      "file": "WD_330.f32.gz"
     },
     {
       "time_utc": "2026-12-17T00:00:00Z",
-      "direction_case": "WD_309",
-      "file": "WD_309.f32.gz"
+      "direction_case": "WD_324",
+      "file": "WD_324.f32.gz"
     },
     {
       "time_utc": "2026-12-17T01:00:00Z",
-      "direction_case": "WD_318",
-      "file": "WD_318.f32.gz"
+      "direction_case": "WD_333",
+      "file": "WD_333.f32.gz"
     },
     {
       "time_utc": "2026-12-17T02:00:00Z",
-      "direction_case": "WD_327",
-      "file": "WD_327.f32.gz"
+      "direction_case": "WD_345",
+      "file": "WD_345.f32.gz"
     },
     {
       "time_utc": "2026-12-17T03:00:00Z",
-      "direction_case": "WD_336",
-      "file": "WD_336.f32.gz"
+      "direction_case": "WD_354",
+      "file": "WD_354.f32.gz"
     },
     {
       "time_utc": "2026-12-17T04:00:00Z",
-      "direction_case": "WD_348",
-      "file": "WD_348.f32.gz"
+      "direction_case": "WD_354",
+      "file": "WD_354.f32.gz"
     },
     {
       "time_utc": "2026-12-17T05:00:00Z",
-      "direction_case": "WD_000",
-      "file": "WD_000.f32.gz"
+      "direction_case": "WD_354",
+      "file": "WD_354.f32.gz"
     },
     {
       "time_utc": "2026-12-17T06:00:00Z",
-      "direction_case": "WD_006",
-      "file": "WD_006.f32.gz"
+      "direction_case": "WD_354",
+      "file": "WD_354.f32.gz"
     },
     {
       "time_utc": "2026-12-17T07:00:00Z",
-      "direction_case": "WD_003",
-      "file": "WD_003.f32.gz"
+      "direction_case": "WD_354",
+      "file": "WD_354.f32.gz"
     },
     {
       "time_utc": "2026-12-17T08:00:00Z",
@@ -264,8 +144,128 @@
     },
     {
       "time_utc": "2026-12-17T09:00:00Z",
-      "direction_case": "WD_354",
-      "file": "WD_354.f32.gz"
+      "direction_case": "WD_357",
+      "file": "WD_357.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T10:00:00Z",
+      "direction_case": "WD_000",
+      "file": "WD_000.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T11:00:00Z",
+      "direction_case": "WD_003",
+      "file": "WD_003.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T12:00:00Z",
+      "direction_case": "WD_009",
+      "file": "WD_009.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T13:00:00Z",
+      "direction_case": "WD_009",
+      "file": "WD_009.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T14:00:00Z",
+      "direction_case": "WD_015",
+      "file": "WD_015.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T15:00:00Z",
+      "direction_case": "WD_171",
+      "file": "WD_171.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T16:00:00Z",
+      "direction_case": "WD_351",
+      "file": "WD_351.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T17:00:00Z",
+      "direction_case": "WD_351",
+      "file": "WD_351.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T18:00:00Z",
+      "direction_case": "WD_351",
+      "file": "WD_351.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T19:00:00Z",
+      "direction_case": "WD_339",
+      "file": "WD_339.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T20:00:00Z",
+      "direction_case": "WD_321",
+      "file": "WD_321.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T21:00:00Z",
+      "direction_case": "WD_285",
+      "file": "WD_285.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T22:00:00Z",
+      "direction_case": "WD_282",
+      "file": "WD_282.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-17T23:00:00Z",
+      "direction_case": "WD_282",
+      "file": "WD_282.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-18T00:00:00Z",
+      "direction_case": "WD_279",
+      "file": "WD_279.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-18T01:00:00Z",
+      "direction_case": "WD_267",
+      "file": "WD_267.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-18T02:00:00Z",
+      "direction_case": "WD_252",
+      "file": "WD_252.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-18T03:00:00Z",
+      "direction_case": "WD_225",
+      "file": "WD_225.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-18T04:00:00Z",
+      "direction_case": "WD_222",
+      "file": "WD_222.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-18T05:00:00Z",
+      "direction_case": "WD_213",
+      "file": "WD_213.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-18T06:00:00Z",
+      "direction_case": "WD_183",
+      "file": "WD_183.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-18T07:00:00Z",
+      "direction_case": "WD_114",
+      "file": "WD_114.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-18T08:00:00Z",
+      "direction_case": "WD_105",
+      "file": "WD_105.f32.gz"
+    },
+    {
+      "time_utc": "2026-12-18T09:00:00Z",
+      "direction_case": "WD_099",
+      "file": "WD_099.f32.gz"
     }
   ]
 }
