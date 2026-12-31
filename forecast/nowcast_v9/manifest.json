@@ -1,10 +1,10 @@
 {
   "schema": "ucy-v9-nowcast-maps-1",
   "version": "9.0",
-  "release": "20261231T103000Z",
-  "observation_utc": "2026-12-31T10:30:00+00:00",
+  "release": "20261231T113000Z",
+  "observation_utc": "2026-12-31T11:30:00+00:00",
   "source": "AURA",
-  "urock_scenario": "WS_02p7_WD_318",
+  "urock_scenario": "WS_02p4_WD_303",
   "width": 499,
   "height": 263,
   "bounds": [
@@ -43,7 +43,7 @@
       35.13862679510699
     ]
   ],
-  "valid_cells": 117708,
+  "valid_cells": 117705,
   "maps": {
     "UTCI": "UTCI.png",
     "PET": "PET.png",
@@ -53,19 +53,19 @@
   "meteo": {
     "iy": "2026",
     "id": "365",
-    "it": "10",
+    "it": "11",
     "imin": "30",
     "qn": "-999",
     "qh": "-999",
     "qe": "-999",
     "qs": "-999",
     "qf": "-999",
-    "U": "2.66",
-    "RH": "45.46",
-    "Tair": "18.95",
-    "pres": "100.443",
+    "U": "2.39",
+    "RH": "43.75",
+    "Tair": "18.88",
+    "pres": "100.40700000000001",
     "rain": "-999",
-    "kdown": "523.42",
+    "kdown": "433.19",
     "snow": "-999",
     "ldown": "-999",
     "fcld": "-999",
@@ -74,7 +74,7 @@
     "lai": "-999",
     "kdiff": "-999",
     "kdir": "-999",
-    "wdir": "318.61"
+    "wdir": "304.45"
   },
   "colour_scales": {
     "UTCI": {
