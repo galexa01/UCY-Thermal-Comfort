@@ -1,10 +1,10 @@
 {
   "schema": "ucy-v9-nowcast-maps-1",
   "version": "9.0",
-  "release": "20261231T153000Z",
-  "observation_utc": "2026-12-31T15:30:00+00:00",
+  "release": "20261231T163000Z",
+  "observation_utc": "2026-12-31T16:30:00+00:00",
   "source": "AURA",
-  "urock_scenario": "WS_01p5_WD_255",
+  "urock_scenario": "WS_01p8_WD_255",
   "width": 499,
   "height": 263,
   "bounds": [
@@ -53,17 +53,17 @@
   "meteo": {
     "iy": "2026",
     "id": "365",
-    "it": "15",
+    "it": "16",
     "imin": "30",
     "qn": "-999",
     "qh": "-999",
     "qe": "-999",
     "qs": "-999",
     "qf": "-999",
-    "U": "1.42",
-    "RH": "61.6",
-    "Tair": "12.54",
-    "pres": "100.507",
+    "U": "1.7",
+    "RH": "69.4",
+    "Tair": "10.87",
+    "pres": "100.55199999999999",
     "rain": "-999",
     "kdown": "0.0",
     "snow": "-999",
@@ -74,7 +74,7 @@
     "lai": "-999",
     "kdiff": "-999",
     "kdir": "-999",
-    "wdir": "254.23"
+    "wdir": "254.18"
   },
   "colour_scales": {
     "UTCI": {
